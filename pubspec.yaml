@@ -1,0 +1,29 @@
+name: carevibe
+description: A health monitoring and alert app for elderly users and their families.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  firebase_core: ^2.23.0 # Stable version
+  firebase_auth: ^4.20.0 # Stable version
+  cloud_firestore: ^4.17.5 # Stable version
+  flutter_blue_plus: ^1.30.0 # Bluetooth Low Energy (BLE) plugin
+  flutter_local_notifications: ^19.2.1 # Local notifications
+  google_fonts: ^6.2.1 # For Inter and PT Sans fonts
+  lucide_icons: ^0.257.0 # <--- CHANGED TO THIS VERSION
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0 # Keep the higher version for lints
+
+flutter:
+  uses-material-design: true
